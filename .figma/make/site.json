@@ -1,0 +1,17 @@
+{
+  "title": "Mikka Interiorismo",
+  "description": "Automate server maintenance with scheduled keep-alive requests every 5 days, ensuring uptime and providing email notifications for any issues.",
+  "robots": {
+    "index": false
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "openGraph": {
+    "image": "/.figma/make/social-image.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
